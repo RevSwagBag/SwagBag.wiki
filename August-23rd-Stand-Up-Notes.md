@@ -1,0 +1,1 @@
+We are continuing to study the code base. The issue has come up that since there is no way to add items, there are no items to remove from the cart, so we shall reorganize to find what would be better, implementing adding items to the cart or simply operating under the assumption that works. More uinfo of the cart's implementation is needed.
