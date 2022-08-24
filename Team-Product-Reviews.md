@@ -6,12 +6,14 @@ A standup typically answers three questions:
 
 # 08-24-2022
 
+### Rakil
+
 _Yesterday_
 * Created a test CI/CD pipeline and hosted both backend and frontend
 * Go over some advanced Angular stuff
 
 _Today_
-* Plan to test more CI/CD related configurations 
+* Plan to test more CI/CD-related configurations 
 * Maybe also get started with writing a basic component
 
 _Issues_
