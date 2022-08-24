@@ -3,3 +3,16 @@ A standup typically answers three questions:
 1. What did you do yesterday?
 2. What are you planning to do today?
 3. Any obstacles or issues, and if so, how do you plan to solve that?
+
+# 08-24-2022
+
+_Yesterday_
+* Created a test CI/CD pipeline and hosted both backend and frontend
+* Go over some advanced Angular stuff
+
+_Today_
+* Plan to test more CI/CD related configurations 
+* Maybe also get started with writing a basic component
+
+_Issues_
+* None
