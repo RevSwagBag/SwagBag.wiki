@@ -36,9 +36,10 @@ to conduct api endpoint tests to ensure functionality.
 
 TBD
 
+
 ### Eric
 
-**Yesterday**:
+**Yesterday**
 
 Set up my environment with VSCode to utilize it also for backend. Ran the application in its current form without issues.
 
