@@ -19,7 +19,7 @@ _Today_
 _Issues_
 * None
 
-Joseph
+### Joseph
 
 **Yesterday**:
 
