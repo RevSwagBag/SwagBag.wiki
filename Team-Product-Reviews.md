@@ -35,3 +35,18 @@ to conduct api endpoint tests to ensure functionality.
 **Issues**
 
 TBD
+
+### Eric
+
+**Yesterday**:
+
+Set up my environment with VSCode to utilize it also for backend. Ran the application in its current form without issues.
+
+**Today**
+
+Continue working with Angular and Spring cohesion, work on a few mockups and wireframes.
+
+**Issues**
+
+Currently none.
+
