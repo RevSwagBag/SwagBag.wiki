@@ -48,3 +48,47 @@ A standup typically answers three questions:
 * reviewed provided code
 ###### Roadblocks:
 * working with Jasmine and Karma
+
+# 08-24-2022
+#### Mason
+###### Workload:
+* finishing html/css 
+* working with Jamison on angular component
+###### Progress:
+* half of html/css is done
+* some of angular done
+###### Roadblocks:
+* not sure how to format product details
+
+#### Jamison
+###### Workload:
+* working on angular product details component
+* making app display details based on product id
+###### Progress:
+* reviewed and made changes to Mason's code
+###### Roadblocks:
+* none
+
+#### Jacob
+###### Workload:
+* merge code into masons branch
+###### Progress:
+* included button and on-click functionality
+###### Roadblocks:
+* none
+
+#### Tyler 
+###### Workload:
+* unit testing
+###### Progress:
+* able to run Karma on browser
+###### Roadblocks:
+* no unit test is being displayed
+
+#### Kandace
+###### Workload:
+* unit testing 
+###### Progress:
+* understand Karma and Jasmine better
+###### Roadblocks:
+* writing and running tests
