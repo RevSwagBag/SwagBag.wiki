@@ -106,3 +106,19 @@ CICD configuration.
 **Issues**
 
 Currently none.
+
+### JOSEPH
+
+**Yesterday**
+
+Created Model, Repo, Service, and Controller class for ProductReview feature. 
+
+**Today**
+
+Must tweak annotations and table relationships between entities. 
+Afterwards, will complete API endpoint testing.
+Once API testing is done, I will conduct the unit tests for the appropriate classes.
+
+**Issues**
+
+Wrapping my head around Data Transfer Objects (DTO)
