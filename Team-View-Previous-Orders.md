@@ -9,10 +9,16 @@ A standup typically answers three questions:
 ### Nate
 
 _Yesterday_
+* Worked through creating the frontend functionality as a team
+* Fixed a bug in the backend where Jackson gets stuck in an infinite loop when trying to serialize objects with circular references
 
 _Today_
+* Finalize the frontend styling
+* Create a feature test branch
+* Spend more time studying Angular
 
 _Issues_
+* None
 
 ### Dhairya
 
