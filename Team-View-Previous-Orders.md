@@ -39,10 +39,14 @@ _Issues_
 ### Lin
 
 _Yesterday_
+* Worked through creating the frontend functionality as a team
+* studied Angular
 
 _Today_
+* continue studying Angular and reviewing past lessons. 
 
 _Issues_
+* none
 
 ### Gio
 
