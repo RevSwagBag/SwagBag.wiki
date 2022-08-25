@@ -8,15 +8,15 @@ A standup typically answers three questions:
 
 ### Rakil
 
-_Yesterday_
+**Yesterday**
 * Created a test CI/CD pipeline and hosted both backend and frontend
 * Go over some advanced Angular stuff
 
-_Today_
+**Today**
 * Plan to test more CI/CD-related configurations 
 * Maybe also get started with writing a basic component
 
-_Issues_
+**Issues**
 * None
 
 ### Joseph
@@ -66,3 +66,17 @@ Working on CI/CD configurations
 
 Currently none.
 
+# 08-25-2022
+
+### Rakil
+
+**Yesterday**
+* Implemented a basic client page for the product review form and to display all reviews
+* Had to debug some session-related issues
+
+**Today**
+* Continue to work on the client side, add more things to the page 
+* Do CI/CD live stream 💪
+
+**Issues**
+* None
