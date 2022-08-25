@@ -92,3 +92,30 @@ A standup typically answers three questions:
 * understand Karma and Jasmine better
 ###### Roadblocks:
 * writing and running tests
+
+# 08-24-2022
+#### Mason
+W: formatting rest of page
+P: fixed error of returning undefined
+R: working with review to add feature
+
+#### Jamison
+W: formating, adding back button
+P: basic feature is done
+R: gettign with review team
+
+#### Jacob
+W: update SQL tables
+P: merged branches incorporate
+R: none
+
+#### Tyler
+W: unit testing
+P: ng test to work, model classes were failing, fix spec file of model classes
+R: none
+
+#### Kandace
+W: writing and runing test
+P: testing 
+R: none
+
