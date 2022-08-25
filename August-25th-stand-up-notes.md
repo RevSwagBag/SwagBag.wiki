@@ -1,0 +1,1 @@
+We have successfully finished the button to remove a cart item
