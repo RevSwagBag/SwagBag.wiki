@@ -31,12 +31,12 @@ _Issues_
 ### Dief
 
 _Yesterday_
-* I spent a while trying to install Angular which was not a success until this morning
-* The problem was due to not selecting the option (check box) of letting node.js install some external tools required by Angular
+* I spent a while trying to install Angular which was not a success until this morning.
+* The problem was due to not selecting the option (check box) of letting node.js install the external tools required for Angular.
 
 _Today_
-* I'll working displaying a message when there is no order history (for my own experience because someone's already working on it).
-* Study for interviews
+* Work on displaying a message when there is no order history to be displayed (it'll be for my own experience because someone's already working on it).
+* Study for interviews.
 
 _Issues_
 * I was able to run the frontend in the regular Git Bash console, but not the VS Code one. It doesn't recognize the ng command (still to be worked on). 
