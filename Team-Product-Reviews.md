@@ -80,3 +80,15 @@ Currently none.
 
 **Issues**
 * None
+
+### Alazar
+
+**Yesterday**
+* Spent more time studying Angular
+
+**Today**
+* Keep working on the FrontEnd
+* Attending CI/CD configurations by Rakil
+
+**Issues**
+* None so far
