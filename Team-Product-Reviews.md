@@ -92,3 +92,17 @@ Currently none.
 
 **Issues**
 * None so far
+
+### Eric
+
+**Yesterday**
+
+Studied more Angular and Spring, checked out Rakil front end solution.
+
+**Today**
+
+CICD configuration.
+
+**Issues**
+
+Currently none.
