@@ -66,10 +66,14 @@ _Issues_
 ### Nate
 
 _Yesterday_
+* Worked on some styling for our frontend
 
 _Today_
+* Watch more videos on Angular (event binding, more property binding)
+* Finish our backend tests
 
 _Issues_
+* None
 
 ### Dhairya
 
