@@ -88,10 +88,17 @@ _Issues_
 
 _Yesterday_
 
+* completed implementation of search product feature
+* Studied basic angular concepts about data binding and services
+
 _Today_
+
+* Complete unit testing for 2 methods in orderService for Porject3
+* Study angular 
 
 _Issues_
 
+* None
 ### Lin
 
 _Yesterday_
