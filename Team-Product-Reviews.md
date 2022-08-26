@@ -66,6 +66,20 @@ Working on CI/CD configurations
 
 Currently none.
 
+### Josh
+
+**Yesterday**
+
+started model service and controller on the backend
+
+**Today**
+
+finished model service and controller
+
+**Issues**
+
+Currently none.
+
 # 08-25-2022
 
 ### Rakil
@@ -122,3 +136,17 @@ Once API testing is done, I will conduct the unit tests for the appropriate clas
 **Issues**
 
 Wrapping my head around Data Transfer Objects (DTO)
+
+### Josh
+
+**Yesterday**
+
+Finished model, service, DTO and controller
+
+**Today**
+
+Writing unit tests
+
+**Issues**
+
+Currently none.
