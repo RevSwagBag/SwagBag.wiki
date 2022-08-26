@@ -95,12 +95,16 @@ A standup typically answers three questions:
 
 # 08-24-2022
 #### Mason
-W: formatting rest of page
-P: fixed error of returning undefined
-R: working with review to add feature
+**Workload: **
+* formatting rest of page
+**Progress: **
+* fixed error of returning undefined
+**Roadblocks: **
+* working with review to add feature
 
 #### Jamison
-W: formating, adding back button
+**Workload: **
+* formatting, adding back button
 P: basic feature is done
 R: gettign with review team
 
