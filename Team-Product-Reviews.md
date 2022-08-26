@@ -165,3 +165,18 @@ Currently none.
 
 **Issues**
 * None
+
+
+### Eric
+
+**Yesterday**
+
+Watched Ci/Cd stream, recorded stream, and provided link to the cohort.
+
+**Today**
+
+Working on getting a refresher on Jest, and study more Spring Boot.
+
+**Issues**
+
+Currently none.
