@@ -93,33 +93,46 @@ A standup typically answers three questions:
 ###### Roadblocks:
 * writing and running tests
 
-# 08-24-2022
+# 08-25-2022
 #### Mason
-**Workload: **
+###### Workload:
 * formatting rest of page
-**Progress: **
+###### Progress:
 * fixed error of returning undefined
-**Roadblocks: **
+###### Roadblocks:
 * working with review to add feature
 
 #### Jamison
-**Workload: **
+###### Workload:
 * formatting, adding back button
-P: basic feature is done
-R: gettign with review team
+###### Progress: 
+* basic feature is done
+###### Roadblocks: 
+* getting with review team
 
 #### Jacob
-W: update SQL tables
-P: merged branches incorporate
-R: none
+###### Workload: 
+* update SQL tables
+###### Progress: 
+* merged branches incorporate
+###### Roadblocks: 
+* none
 
 #### Tyler
-W: unit testing
-P: ng test to work, model classes were failing, fix spec file of model classes
-R: none
+###### Workload: 
+* unit testing
+###### Progress: 
+* ng test is working
+* fixed spec files of model classes
+###### Roadblocks: 
+* none
 
 #### Kandace
-W: writing and runing test
-P: testing 
-R: none
+Workload: 
+* writing and running test
+Progress: 
+* testing 
+Roadblocks: 
+* none
 
+# 08-26-2022
