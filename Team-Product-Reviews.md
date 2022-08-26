@@ -150,3 +150,18 @@ Writing unit tests
 **Issues**
 
 Currently none.
+
+# 08-25-2022
+
+### Rakil
+
+**Yesterday**
+* CI/CD live stream (it was a success ✅
+* Added ability to delete personal review(s) from product-view page
+
+**Today**
+* Tweak and make any small changes
+* Plan to merge all feature branches to dev and fix npm-related issues
+
+**Issues**
+* None
