@@ -128,11 +128,47 @@ A standup typically answers three questions:
 * none
 
 #### Kandace
-Workload: 
+###### Workload: 
 * writing and running test
-Progress: 
+###### Progress: 
 * testing 
-Roadblocks: 
+###### Roadblocks: 
 * none
 
 # 08-26-2022
+#### Jamison
+###### Workload: 
+* see where Mason left off
+* make some changes to page formatting
+###### Progress: 
+* none
+###### Roadblocks: 
+* none
+
+#### Jacob
+###### Workload:
+* look into dark mode feature implementation
+* help with Mason's work
+###### Progress: 
+* added details column to sql tables
+* integrated additional info into details page
+###### Roadblocks: 
+* none
+
+#### Tyler
+###### Workload: 
+* unit testing
+* look into other testing frameworks
+###### Progress: 
+* karma and jasmine working
+###### Roadblocks: 
+* none
+
+#### Kandace
+###### Workload: 
+* decide which testing framework is best for project
+* look into dark mode feature implementation
+###### Progress: 
+* wrote testing for product details component
+###### Roadblocks: 
+* detail with angular testing errors
