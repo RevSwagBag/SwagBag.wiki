@@ -1,1 +1,0 @@
-Removal: previous implementation made the remove option remove one item from each, issue was most likely improper grammar on how to reduce quantity, reimplementation pending. 
