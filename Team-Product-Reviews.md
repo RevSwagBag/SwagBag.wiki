@@ -156,7 +156,7 @@ Currently none.
 ### Rakil
 
 **Yesterday**
-* CI/CD live stream (it was a success ✅
+* CI/CD live stream (it was a success ✅)
 * Added ability to delete personal review(s) from product-view page
 
 **Today**
