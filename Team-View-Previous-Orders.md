@@ -24,9 +24,18 @@ _Issues_
 
 _Yesterday_
 
+* Worked through creating the frontend functionality as a team
+* Updated getOrders() method to get orders of logged in user
+* Worked on feature to search products to get familiar with typescript and angular
+
 _Today_
 
+* Angular Study
+* Work on search product feature
+
 _Issues_
+
+* Transferring an array between 2 components to display searched product list
 
 ### Dief
 
