@@ -1,1 +1,0 @@
-Jasmine testing reviews are going well. Working on preliminary remove password front-end. Abraham cleaning up code with comments and documentation.
