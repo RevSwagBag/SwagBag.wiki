@@ -102,10 +102,16 @@ _Issues_
 ### Lin
 
 _Yesterday_
+* Displayed a messaged for customers with no orders
+* Studied angular 
 
 _Today_
+* Complete unit testing for 2 methods in orderService for Porject3
+* Study angular
+* Study Spring
 
 _Issues_
+* none
 
 ### Gio
 
