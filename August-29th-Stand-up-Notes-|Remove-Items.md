@@ -1,0 +1,1 @@
+Continuing development of password; back end is mostly completed beyond testing, front end similar. Need to add confirm pasword. Old password, NEWpassword, confirmed. Zane and Abraham shall be developing it.
