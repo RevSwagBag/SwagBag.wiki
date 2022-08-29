@@ -159,7 +159,10 @@ _Issues_
 ### Gio
 
 _Yesterday_
+study angular and spring
 
 _Today_
+study angular and spring
+discuss new feature
 
 _Issues_
