@@ -126,10 +126,16 @@ _Issues_
 ### Nate
 
 _Yesterday_
+* Studied Angular over the weekend
+* Pushed our week 1 feature
 
 _Today_
+* Begin on the search feature
+* Do initial research on Jest
+* Go through interview prep documents
 
 _Issues_
+* None
 
 ### Dhairya
 
