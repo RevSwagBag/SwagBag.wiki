@@ -197,3 +197,17 @@ Currently none.
 
 **Issues**
 * None
+
+### Joseph
+
+**Yesterday**
+* Saturday conducted more in depth research regarding role-based authentication
+* Sunday began implementing appropriate Enums and configuration class we can utilize
+to ensure certain API endpoints are exclusive ONLY to users with ADMIN role
+
+**Today**
+* Continue implementing configuration
+* Test configuration to ensure compatibility with code base.
+
+**Issues**
+* None
