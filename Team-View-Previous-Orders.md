@@ -151,10 +151,16 @@ _Issues_
 ### Lin
 
 _Yesterday_
+* Studied Angular
+* Read some introductory articles of Jest
+* Reviewed Data Structures in java
 
 _Today_
+* Study more Jest
+* Prepare for interviews
 
 _Issues_
+* none
 
 ### Gio
 
