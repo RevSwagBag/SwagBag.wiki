@@ -211,3 +211,17 @@ to ensure certain API endpoints are exclusive ONLY to users with ADMIN role
 
 **Issues**
 * None
+
+### Josh
+
+**Yesterday**
+
+Tried to rest and relax over the weekend
+
+**Today**
+
+Play around with admin portal, to decide on best design
+
+**Issues**
+
+Balancing work with personal life issues / problems.
