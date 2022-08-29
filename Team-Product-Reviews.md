@@ -225,3 +225,17 @@ Play around with admin portal, to decide on best design
 **Issues**
 
 Balancing work with personal life issues / problems.
+
+### Eric
+
+**Yesterday**
+
+Studied Jest and practiced more with Spring Boot.
+
+**Today**
+
+Work on the pipeline and making sure that I correctly push my updates from my branch.
+
+**Issues**
+
+Figuring out the pipeline/GitHub configuration with proper branch separation.
