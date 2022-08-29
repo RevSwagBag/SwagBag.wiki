@@ -120,3 +120,38 @@ _Yesterday_
 _Today_
 
 _Issues_
+
+# 08-26-2022
+
+### Nate
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
+### Dhairya
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
+* None
+### Lin
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
+### Gio
+
+_Yesterday_
+
+_Today_
+
+_Issues_
