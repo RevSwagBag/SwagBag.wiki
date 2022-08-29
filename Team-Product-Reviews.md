@@ -180,3 +180,20 @@ Working on getting a refresher on Jest, and study more Spring Boot.
 **Issues**
 
 Currently none.
+
+# 08-29-2022
+
+### Rakil
+
+**Yesterday**
+* On Friday, I mainly worked on CSS and made some last-minute changes
+* Merged Review component with the View Product page
+* Merged a few other components to communicate with each other
+* Added the dev branch as the source for CI/CD and did a test deploy
+
+**Today**
+* Start designing the admin portal
+* Possibly get started with writing some code as well
+
+**Issues**
+* None
