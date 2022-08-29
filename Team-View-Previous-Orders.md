@@ -142,10 +142,15 @@ _Issues_
 ### Dhairya
 
 _Yesterday_
+* finished search product feature, refactoring and workflow needs to be improvised
+* Studied Angular
 
 _Today_
+* Learn about front end testing using jest
+* Prepare java, spring boot and data structures for interview
 
 _Issues_
+* None
 
 * None
 ### Lin
