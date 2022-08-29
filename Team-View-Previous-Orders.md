@@ -65,8 +65,10 @@ _Issues_
 ### Gio
 
 _Yesterday_
+study angular
 
 _Today_
+study angular and spring
 
 _Issues_
 
