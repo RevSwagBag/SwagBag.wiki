@@ -183,10 +183,15 @@ _Issues_
 ### Nate
 
 _Yesterday_
+* Finished search functionality (with search button)
+* Practiced a few interview questions and went over some client details
 
 _Today_
+* Refactor search functionality to respond to input change event and remove the search button
+* Start Jest testing, finish display-orders component testing
 
 _Issues_
+* None
 
 ### Dhairya
 
