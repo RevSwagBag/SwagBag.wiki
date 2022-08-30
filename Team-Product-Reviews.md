@@ -255,3 +255,22 @@ Figuring out the pipeline/GitHub configuration with proper branch separation.
 
 **Issues**
 * None
+
+### Joseph
+
+**Yesterday**
+
+* Refactored initial implementation of configuration for role-based authentication. 
+* Further research and internal dialogue with team revealed dependency used would not
+* be compatible with project. Conducted further research on how to integrate role/permission Enums
+* into current code base.
+
+**Today**
+
+* Will communicate with team to share notes on feature implementation. Once functionality is
+* achieved, will build backend tests for new feature.
+
+**Issues**
+
+* Learning frontend unit testing/Jest to be a more valuable asset. Conquering the learning curve
+* for frontend unit testing. 
