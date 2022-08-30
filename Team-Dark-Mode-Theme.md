@@ -34,3 +34,40 @@ A standup typically answers three questions:
 * written spec file to test rendering
 ###### Roadblocks:
 * handling jest errors
+
+
+# 08-30-2022
+#### Jamison
+###### Workload:
+* waiting for other teams to finish
+* fix bugs with dark mode
+###### Progress: 
+* helped Jacob yesterday
+###### Roadblocks: 
+* none
+
+#### Jacob
+###### Workload: 
+* waiting for other teams
+###### Progress: 
+* done with dark mode
+* worked with Jamison to fix order history page
+###### Roadblocks: 
+* none
+
+#### Tyler
+###### Workload: 
+* unit testing 
+###### Progress: 
+* mocking router
+###### Roadblocks: 
+* how to mock product service
+
+#### Kandace
+###### Workload: 
+* unit testing product details view
+* integrated testing dark mode feature
+###### Progress: 
+* tested page rendering
+###### Roadblocks: 
+* mocking in jest
