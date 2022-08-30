@@ -177,3 +177,29 @@ study angular and spring
 discuss new feature
 
 _Issues_
+
+# 08-30-2022
+
+### Nate
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
+### Dhairya
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
+### Lin
+
+_Yesterday_
+
+_Today_
+
+_Issues_
