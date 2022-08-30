@@ -274,3 +274,17 @@ Figuring out the pipeline/GitHub configuration with proper branch separation.
 
 * Learning frontend unit testing/Jest to be a more valuable asset. 
 * Conquering the learning curve for frontend unit testing. 
+
+### Josh
+
+**Yesterday**
+
+Became much more comfortable with Angular. 
+
+**Today**
+
+Become familiar with Jest
+
+**Issues**
+
+None right now.
