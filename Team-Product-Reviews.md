@@ -239,3 +239,19 @@ Work on the pipeline and making sure that I correctly push my updates from my br
 **Issues**
 
 Figuring out the pipeline/GitHub configuration with proper branch separation.
+
+# 08-30-2022
+
+### Rakil
+
+**Yesterday**
+* Implemented protected routes to make sure only logged-in users can access verified routes
+* Added a way to register as an admin with an access code
+* Init the admin component
+
+**Today**
+* Continue to work on the admin component
+* Decide how to store images, and a few other things
+
+**Issues**
+* None
