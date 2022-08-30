@@ -196,10 +196,15 @@ _Issues_
 ### Dhairya
 
 _Yesterday_
+* studied jest testing
+* studied java and data structures for interview
 
 _Today_
+* order component testing using jest
+* study Spring and more java
 
 _Issues_
+*none
 
 ### Lin
 
