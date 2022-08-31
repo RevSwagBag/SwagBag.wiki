@@ -1,0 +1,1 @@
+Implementation of change password front-end is fully complete barring any further changes. David applying back-end logic to it.
