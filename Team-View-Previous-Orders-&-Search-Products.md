@@ -209,10 +209,15 @@ _Issues_
 ### Lin
 
 _Yesterday_
+* Studied jest
+* Studied Spring
+* Practice interview questions with our group 
 
 _Today_
+* Test order service with jest
 
 _Issues_
+* none
 
 # 08-31-2022
 
@@ -241,7 +246,11 @@ _Issues_
 ### Lin
 
 _Yesterday_
+* Tested order service with Jest
+* Interview practice and past projects review with our group
 
 _Today_
+* Review Angular and watch more videos on Jest
 
 _Issues_
+* none
