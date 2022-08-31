@@ -303,3 +303,17 @@ None right now.
 
 **Issues**
 * None
+
+
+### Joseph
+
+**Yesterday**
+* Reviewed TypeScript Documentation
+* Angular CLI reinforcement training
+
+**Today**
+* Once new feature is implemented, conduct backend test
+* Continue to study Angular/CLI and Jest unit testing resources
+
+**Issues**
+* None
