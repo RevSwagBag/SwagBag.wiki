@@ -213,3 +213,35 @@ _Yesterday_
 _Today_
 
 _Issues_
+
+# 08-31-2022
+
+### Nate
+
+_Yesterday_
+* Refactored search to respond to input events instead of a click event
+* Search branch is finalized
+* Reviewed previous project technologies (Spring, AWS)
+
+_Today_
+* Add dropdown to navbar on search branch
+* Watch more videos on Jest, try rewriting order-card component testing with Jest mocks
+
+_Issues_
+* Discovered a bug where the same product id can be added to the cart as multiple objects, will work on fixing after this week's feature merges
+
+### Dhairya
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
+### Lin
+
+_Yesterday_
+
+_Today_
+
+_Issues_
