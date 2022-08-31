@@ -288,3 +288,18 @@ Become familiar with Jest
 **Issues**
 
 None right now.
+
+# 08-31-2022
+
+### Rakil
+
+**Yesterday**
+* Implemented the admin portal
+* Added a table-based view for the admin
+
+**Today**
+* Work on the edit and delete logic for the admin portal
+* And merge the branches into dev
+
+**Issues**
+* None
