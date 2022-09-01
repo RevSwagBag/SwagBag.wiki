@@ -254,3 +254,56 @@ _Today_
 
 _Issues_
 * none
+
+# 09-01-2022
+
+### Nate
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
+### Dhairya
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
+### Lin
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
+# 09-02-2022
+
+### Nate
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
+### Dhairya
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
+### Lin
+
+_Yesterday_
+
+_Today_
+
+_Issues_
+
