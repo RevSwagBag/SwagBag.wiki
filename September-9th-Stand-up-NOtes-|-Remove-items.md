@@ -1,0 +1,1 @@
+Backend is pushed up with tests, Jest is still in progress. Research more intuitive UI than alerts. Put box under the confirm. David implementing checking for login and for the old password. Zane implementing formatting for error messages and practicing Jest. Abraham practicing Jest
