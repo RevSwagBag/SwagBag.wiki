@@ -317,3 +317,15 @@ None right now.
 
 **Issues**
 * None
+
+### Josh
+
+**Yesterday**
+
+learned about Jest
+**Today**
+
+implement front end tests
+**Issues**
+
+Currently none.
