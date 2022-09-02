@@ -105,7 +105,7 @@ A standup typically answers three questions:
 ###### Roadblocks: 
 * eventual merging
 
-#09-01-2022
+# 09-01-2022
 #### Jamison
 ###### Workload: 
 * get with someone to help with another feature
