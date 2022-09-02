@@ -105,3 +105,37 @@ A standup typically answers three questions:
 ###### Roadblocks: 
 * eventual merging
 
+#09-01-2022
+#### Jamison
+###### Workload: 
+* get with someone to help with another feature
+###### Progress: 
+* none
+###### Roadblocks: 
+* none
+
+#### Jacob
+###### Workload: 
+* get with someone to help with another feature
+###### Progress:
+* none
+###### Roadblocks:
+* none
+
+#### Tyler
+###### Workload: 
+* unit testing
+###### Progress: 
+* coverage
+###### Roadblocks: 
+* none
+
+#### Kandace
+###### Workload:
+* integrated testing dark mode
+* think bout the presentation
+###### Progress:
+* test button and changes to page
+###### Roadblock: 
+* none
+
