@@ -275,7 +275,7 @@ _Issues_
 
 _Yesterday_
 
-* Resolved a bug in add to cart page
+* Resolved a bug in add to cart page where the same product id can be added to the cart as multiple objects
 * Studied javascript
 * discussed P2 frontend with the Team
 
