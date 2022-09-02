@@ -329,3 +329,28 @@ implement front end tests
 **Issues**
 
 Currently none.
+
+# 09-01-2022
+
+### Rakil
+
+**Yesterday**
+* Finished adding and editing products functionality for admin
+
+**Today**
+* Get started with setting up s3 bucket
+* Implement the logic to add and edit products image 
+
+**Issues**
+* None
+
+# 09-02-2022
+**Yesterday**
+* Finished s3 bucket implementation
+
+**Today**
+* Test mainly and bug fixes
+* Start merging the branches 
+
+**Issues**
+* None
