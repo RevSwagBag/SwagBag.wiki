@@ -266,10 +266,14 @@ _Issues_
 ### Nate
 
 _Yesterday_
+* Added a simple dropdown menu to the navbar using CSS
 
 _Today_
+* Cleanup f_search branch and prepare for merge
+* Prepare for interview more
 
 _Issues_
+* None
 
 ### Dhairya
 
@@ -300,36 +304,18 @@ _Issues_
 ### Nate
 
 _Yesterday_
+* Refactored navbar and cleaned up some styling
+* Added missing backend tests for product controller and product service
+* Became more comfortable writing tests for Spring Webmvc controllers
+* f_search PR is submitted
 
 _Today_
+* Redo order-card component jest testing to become more comfortable writing unit tests with Angular/Jest
+* Create t_search branch based on f_search and begin/finish frontend tests for search feature
+* Prepare topics to study for interviews
 
 _Issues_
-
-### Dhairya
-
-_Yesterday_
-
-_Today_
-
-_Issues_
-
-### Lin
-
-_Yesterday_
-
-_Today_
-
-_Issues_
-
-# 09-03-2022
-
-### Nate
-
-_Yesterday_
-
-_Today_
-
-_Issues_
+* None
 
 ### Dhairya
 
