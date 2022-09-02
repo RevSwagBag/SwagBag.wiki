@@ -239,9 +239,15 @@ _Issues_
 
 _Yesterday_
 
+* Studied spring and Java advanced
+
 _Today_
 
+* study javascript
+
 _Issues_
+
+* None
 
 ### Lin
 
@@ -269,9 +275,17 @@ _Issues_
 
 _Yesterday_
 
+* Resolved a bug in add to cart page
+* Studied javascript
+* discussed P2 frontend with the Team
+
 _Today_
 
+* Study about P3 and spend more time on javaScript and Spring
+
 _Issues_
+
+* None
 
 ### Lin
 
