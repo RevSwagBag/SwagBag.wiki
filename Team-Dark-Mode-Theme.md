@@ -71,3 +71,37 @@ A standup typically answers three questions:
 * tested page rendering
 ###### Roadblocks: 
 * mocking in jest
+
+# 08-31-2022
+#### Jamison
+###### Workload: 
+* helping out on different feature
+###### Progress: 
+* none
+###### Roadblocks: 
+* none
+
+#### Jacob
+###### Workload: 
+* helping out on different feature
+###### Progress: 
+* none
+###### Roadblocks: 
+* none
+
+#### Tyler
+###### Workload: 
+* check coverage
+###### Progress: 
+* testing for product details
+###### Roadblocks: 
+* none
+
+#### Kandace
+###### Workload: 
+* integrated testing for dark mode
+###### Progress: 
+* tested button
+###### Roadblocks: 
+* eventual merging
+
