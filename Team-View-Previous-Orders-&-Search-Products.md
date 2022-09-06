@@ -294,10 +294,13 @@ _Issues_
 ### Lin
 
 _Yesterday_
+* Interview prep
 
 _Today_
+* Review java basics and Angular
 
 _Issues_
+* none
 
 # 09-02-2022
 
